@@ -558,6 +558,5 @@ iperf3 -c 10.10.10.1 -t 180
 
 ![Built and tested by Mlungisi](https://capsule-render.vercel.app/api?type=waving&color=0:04302b,50:0f7a5c,100:7ac143&height=230&section=footer&text=Built%20and%20tested%20by%20Mlungisi&fontSize=36&fontColor=ffffff&fontAlignY=62&desc=Network%20Engineer%20%7C%20Johannesburg%2C%20South%20Africa%20%7C%20PRTG%20%2B%20VyOS%20SNMP%20Monitoring%20Lab&descSize=15&descAlignY=80)
 
-[github.com/mlungisi707](https://github.com/mlungisi707)
 
 </div>
