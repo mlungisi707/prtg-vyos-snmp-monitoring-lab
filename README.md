@@ -466,29 +466,7 @@ prtg-vyos-snmp-monitoring-lab/
 │   ├── sw1-vyos.conf
 │   ├── prtg-settings.md
 │   └── test-commands.md
-└── images/
-    ├── 01-vmware-nat-dhcp-settings.png
-    ├── 02-r1-adapter2-lan-segment.png
-    ├── 03-r1-config-after-reboot.png
-    ├── 04-sw1-bridge-data-link.png
-    ├── 05-r1-data-link-ping.png
-    ├── 06-sw1-snmp-listening.png
-    ├── 07-r1-snmp-listening.png
-    ├── 08-prtg-clean-baseline-tree.png
-    ├── 09-prtg-group-trigger-rules.png
-    ├── 10-email-mx-error-before.png
-    ├── 11-email-relay-ok-after.png
-    ├── 12-gmail-test-email.png
-    ├── 13-r1-eth1-disable-console.png
-    ├── 14-prtg-eth1-red-pings-green.png
-    ├── 15-prtg-alarms-probe-health.png
-    ├── 16-down-email-0904.png
-    ├── 17-r1-eth1-restored-ping.png
-    ├── 18-recovery-email-0913.png
-    ├── 19-prtg-all-green-after-restore.png
-    ├── 20-gmail-search-two-emails.png
-    ├── 21-iperf3-client-930mbit.png
-    └── 22-r1-iperf3-server-start.png
+└── images/ 22 numbered evidence pictures
 ```
 
 `r1-vyos.conf` and `sw1-vyos.conf` hold only the commands this lab used. [`prtg-settings.md`](configs/prtg-settings.md) lists the PRTG settings and [`test-commands.md`](configs/test-commands.md) lists the test commands. No password, app password, SNMP value or token is stored in this repo. Secrets are shown as `<REDACTED>`, and screenshots with addresses are blurred or cropped.
